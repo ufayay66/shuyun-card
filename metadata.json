@@ -1,0 +1,6 @@
+{
+  "name": "AI 营销与服务卡片矩阵",
+  "description": "高精度还原六大 AI 商业赋能卡片视觉展示组件",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
